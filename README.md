@@ -1,7 +1,6 @@
 # Limpeza do Pedro
 
-Um script batch simples pra manter o PC limpo e rodando suave.  
-
+Um script batch simples pra manter o PC limpo e leve.
 ## O que faz
 
 - Diagnóstico básico de CPU, RAM e disco  
@@ -21,4 +20,3 @@ Um script batch simples pra manter o PC limpo e rodando suave.
 
 - Executa como administrador automaticamente  
 - Limpa cache de Chrome e Edge  
-- Não se responsabiliza se você apagar algo importante 😅  
