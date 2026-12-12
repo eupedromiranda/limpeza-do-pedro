@@ -19,4 +19,5 @@ Um script batch simples pra manter o PC limpo e leve.
 ## Observações
 
 - Executa como administrador automaticamente  
-- Limpa cache de Chrome e Edge  
+- Limpa cache de Chrome e Edge 
+- .bat feito para Windows
